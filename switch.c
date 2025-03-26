@@ -8,3 +8,5 @@ switch(choice):
 {
 case 1:
 { printf("btec cse");}
+case 2:
+{ printf("btec Aiml");}
