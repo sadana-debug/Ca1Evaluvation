@@ -7,7 +7,8 @@ scanf("%d", &choice);
 switch(choice):
 {
 case 1:
-{ printf("btec cse");}
+{ printf("btec cse");
+ printf("core course");}
 case 2:
 { printf("btec Aiml");}
 case 3:
