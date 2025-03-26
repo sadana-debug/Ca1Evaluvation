@@ -13,6 +13,7 @@ case 2:
 { printf("btec Aiml");
  printf("2nd course");}
 case 3:
-{ printf("btec ECE");}
+{ printf("btec ECE");
+printf("course 3 ");}
 case 4:
 { printf("btec MEC");}
