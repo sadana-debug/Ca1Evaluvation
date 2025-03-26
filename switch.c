@@ -12,3 +12,5 @@ case 2:
 { printf("btec Aiml");}
 case 3:
 { printf("btec ECE");}
+case 4:
+{ printf("btec MEC");}
