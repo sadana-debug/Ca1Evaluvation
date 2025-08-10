@@ -2,7 +2,7 @@ include<stio.h>
 int main ()
 {
 int choice;
-printf("enter your choice ");
+printf("ente your choice ");
 scanf("%d", &choice);
 switch(choice):
 {
@@ -13,4 +13,4 @@ case 2:
 case 3:
 { printf("btec ECE");}
 case 4:
-{ printf("btec MEC");}
+{ printf("btec MEC")
