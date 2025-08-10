@@ -1,8 +1,8 @@
-#include<stio.h>
+include<stio.h>
 int main ()
 {
 int choice;
-printf("enetr yr choice ");
+printf("enter your choice ");
 scanf("%d", &choice);
 switch(choice):
 {
